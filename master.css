@@ -1,0 +1,119 @@
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/static/Figtree-Medium.ttf");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/static/Figtree-ExtraBold.ttf");
+  font-weight: 800;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  min-height: 100vh;
+  padding: 2.4rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: var(--yellow);
+  font-family: "Figtree", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--gray-950);
+}
+
+.main-section {
+  width: 100%;
+  max-width: 38.4rem;
+}
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+
+  padding: 2.4rem;
+  background-color: var(--white);
+  border-radius: 2rem;
+  border: 1px solid var(--gray-950);
+  box-shadow: 8px 8px 0 0 var(--gray-950);
+}
+
+.blog-img {
+  display: block;
+  width: 100%;
+  margin-bottom: 1.2rem;
+  border-radius: 1rem;
+}
+
+.category {
+  padding: 0.4rem 1.2rem;
+  background-color: var(--yellow);
+  border-radius: 0.4rem;
+
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.publish-date {
+  font-size: 1.4rem;
+}
+
+.blog-title-link:link,
+.blog-title-link:visited {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s;
+}
+.blog-title-link:hover,
+.blog-title-link:active,
+.blog-title-link:focus-visible {
+  color: var(--yellow);
+}
+
+.blog-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.blog-description {
+  margin-bottom: 1.2rem;
+  color: var(--gray-500);
+  line-height: 1.5;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.author-img {
+  width: 3.2rem;
+}
