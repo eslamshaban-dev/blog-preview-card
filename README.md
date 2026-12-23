@@ -11,7 +11,6 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
 ## Overview
@@ -70,13 +69,6 @@ so each color is written once and reused everywhere:
 
 I want to get better at sizing elements: knowing when to use `width`,
 `max-width` or `min-width`, and taking exact sizes from the design.
-
-### AI Collaboration
-
-I built the first version myself. Then I used Claude to review it.
-It explained the problems in my code and wrote some of the fixes,
-like the sizes, spacing and class names. I applied them and made sure
-I understood each change.
 
 ## Author
 
