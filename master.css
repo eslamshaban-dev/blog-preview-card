@@ -65,6 +65,7 @@ body {
 .blog-img {
   display: block;
   width: 100%;
+  height: auto;
   margin-bottom: 1.2rem;
   border-radius: 1rem;
 }
@@ -116,4 +117,5 @@ body {
 
 .author-img {
   width: 3.2rem;
+  height: auto;
 }
