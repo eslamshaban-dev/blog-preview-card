@@ -86,12 +86,14 @@ body {
 .blog-title-link:visited {
   text-decoration: none;
   color: inherit;
-  transition: all 0.3s;
 }
 .blog-title-link:hover,
 .blog-title-link:active,
 .blog-title-link:focus-visible {
-  color: var(--yellow);
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
 }
 
 .blog-title {
